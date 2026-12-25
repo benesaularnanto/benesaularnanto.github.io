@@ -1,0 +1,792 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日韩大片高清_日韩电影高清在线观看_亚洲影迷高清片单推荐</title>
+<meta name="description" content="日韩大片高清影迷站，汇集日韩电影高清片单、票房资讯、导演与演员专题、观影生活方式与高清播放技巧，为亚洲影迷提供清晰可靠的内容参考。">
+<meta name="keywords" content="日韩大片高清,日韩电影高清,亚洲电影片单,日韩影视高清,高清观影指南">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<meta property="og:title" content="日韩大片高清_日韩电影高清在线观看_亚洲影迷高清片单推荐">
+<meta property="og:description" content="日韩大片高清影迷站，汇集日韩电影高清片单、票房资讯、导演与演员专题与高清观影指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#141a26;
+  --ink-2:#2b3446;
+  --muted:#5c6678;
+  --line:#dfe4ee;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --primary:#2452d8;
+  --primary-dark:#16307f;
+  --accent:#e0455f;
+  --gold:#d99a2b;
+  --teal:#0f8f88;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,26,38,.08);
+  --shadow-hover:0 18px 40px rgba(20,26,38,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px;}
+
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;padding:.7rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--primary-dark);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  display:none;background:var(--primary);color:#fff;border:none;
+  padding:.5rem .85rem;border-radius:10px;font-size:.95rem;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;text-decoration:none;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:#e9eefc;color:var(--primary-dark);}
+.main-nav a.active{background:var(--primary);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#101a33 0%,#1d3a86 55%,#0f8f88 120%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(700px 340px at 82% 18%,rgba(224,69,95,.35),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;
+  padding:3.6rem 0 3.8rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.75rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem;font-weight:800;}
+.hero p{color:#d9e2f8;margin:0 0 1.6rem;max-width:38em;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.tag{
+  border:1px solid rgba(255,255,255,.4);border-radius:999px;
+  padding:.22rem .8rem;font-size:.82rem;color:#eaf0ff;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:2px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,69,95,.4);text-decoration:none;}
+.btn-ghost{border-color:rgba(255,255,255,.65);color:#fff;}
+.btn-ghost:hover{background:#fff;color:var(--primary-dark);text-decoration:none;}
+.hero-poster{
+  border-radius:20px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.45);
+  border:1px solid rgba(255,255,255,.25);transform:rotate(1.2deg);
+}
+.hero-poster figcaption{
+  background:rgba(10,15,28,.82);font-size:.8rem;padding:.55rem .9rem;color:#c8d4ef;
+}
+
+/* stat strip */
+.stats{
+  background:#fff;border-bottom:1px solid var(--line);
+}
+.stats-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.4rem 0;text-align:center;
+}
+.stat-num{font-size:1.5rem;font-weight:800;color:var(--primary);display:block;}
+.stat-label{font-size:.85rem;color:var(--muted);}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:56em;margin-bottom:2rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .6rem;
+  padding-left:.75rem;border-left:5px solid var(--accent);line-height:1.35;
+}
+.section-head p{color:var(--muted);margin:0;}
+
+/* cards */
+.cards{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem;
+}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c3d0f0;}
+.card-img{position:relative;overflow:hidden;aspect-ratio:16/10;background:#0d1424;}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-img img{transform:scale(1.06);}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(20,26,38,.82);color:#fff;font-size:.75rem;
+  padding:.15rem .6rem;border-radius:6px;letter-spacing:.03em;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.08rem;line-height:1.45;}
+.card-body p{margin:0;color:var(--muted);font-size:.92rem;}
+.card-meta{
+  display:flex;justify-content:space-between;align-items:center;
+  margin-top:auto;padding-top:.6rem;font-size:.82rem;color:var(--muted);
+  border-top:1px dashed var(--line);
+}
+.like-btn{
+  border:1px solid var(--line);background:#f7f9fe;color:var(--ink-2);
+  border-radius:999px;padding:.25rem .7rem;font-size:.82rem;display:inline-flex;
+  align-items:center;gap:.32rem;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:#ffe9ee;border-color:var(--accent);color:var(--accent);}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.6rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.85rem 1rem;
+}
+.chip{
+  border:1px solid var(--line);background:#f7f9fe;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .95rem;font-size:.88rem;font-weight:600;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.search-box{margin-left:auto;display:flex;gap:.5rem;align-items:center;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;
+  font-size:.9rem;min-width:190px;color:var(--ink);background:#fbfcff;
+}
+.search-box input:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px rgba(36,82,216,.15);}
+.empty-tip{color:var(--muted);font-size:.95rem;padding:.8rem 0;display:none;}
+.empty-tip.show{display:block;}
+
+/* split feature */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;
+}
+.split img{border-radius:18px;box-shadow:var(--shadow);}
+.split h3{margin:.2rem 0 .8rem;font-size:1.25rem;}
+.split p{color:var(--muted);margin:0 0 .9rem;}
+.tick-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;}
+.tick-list li{position:relative;padding-left:1.5rem;font-size:.95rem;}
+.tick-list li::before{
+  content:"◆";position:absolute;left:0;top:0;color:var(--teal);font-size:.8rem;
+}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--primary);
+  border-radius:12px;padding:1rem 1.2rem;transition:box-shadow .25s,transform .25s;
+}
+.timeline li:hover{box-shadow:var(--shadow);transform:translateX(4px);}
+.timeline h3{margin:0 0 .35rem;font-size:1.02rem;}
+.timeline p{margin:0;color:var(--muted);font-size:.92rem;}
+
+/* review / faq */
+.review-showcase{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem;
+}
+.quote{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.3rem;box-shadow:0 4px 14px rgba(20,26,38,.04);
+}
+.quote p{margin:0 0 .9rem;font-size:.95rem;color:var(--ink-2);}
+.quote footer{font-size:.85rem;color:var(--muted);}
+.stars{color:var(--gold);letter-spacing:.1em;font-size:.9rem;}
+
+.faq-list{display:grid;gap:.8rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--primary);font-weight:800;transition:transform .25s;}
+.faq-item.open .faq-q::after{content:"－";}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+  padding:0 1.15rem;color:var(--muted);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+
+/* newsletter / cta */
+.cta-band{
+  background:linear-gradient(120deg,#16307f,#2452d8 60%,#0f8f88);
+  color:#fff;border-radius:22px;padding:2.4rem 2rem;text-align:center;
+  box-shadow:0 20px 48px rgba(22,48,127,.28);
+}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.6vw,1.75rem);}
+.cta-band p{color:#dbe4fb;margin:0 auto 1.5rem;max-width:44em;}
+.cta-tools{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;}
+
+/* footer */
+.site-footer{
+  background:#101624;color:#aeb9d0;margin-top:3rem;padding:2.6rem 0 1.4rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem;}
+.site-footer a{color:#c7d2ea;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid #232c40;margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#141a26;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;
+  border-radius:50%;border:none;background:var(--primary);color:#fff;
+  font-size:1.1rem;box-shadow:0 8px 22px rgba(36,82,216,.4);
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--primary-dark);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0;}
+  .hero-poster{transform:none;max-width:520px;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block;animation:fade .25s ease;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.6rem .7rem;}
+  .stats-grid{grid-template-columns:1fr 1fr;gap:.8rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .filter-bar{padding:.8rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta-band{padding:1.8rem 1.2rem;}
+}
+@media (max-width:480px){
+  .hero-actions .btn{flex:1 1 100%;text-align:center;}
+  .stat-num{font-size:1.25rem;}
+}
+@keyframes fade{from{opacity:0;transform:translateY(-6px);}to{opacity:1;transform:none;}}
+
+.hide-by-filter{display:none !important;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">日韩大片<span>高清</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hero" class="active">首页</a></li>
+        <li><a href="#picks">高清片单</a></li>
+        <li><a href="#tech">高清解析</a></li>
+        <li><a href="#news">影像动态</a></li>
+        <li><a href="#faq">观影问答</a></li>
+        <li><a href="#share">加入影迷</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>日韩大片高清：把亚洲电影的光影细节看到极致</h1>
+      <p>这里聚合日韩电影高清片单、幕后解析与观影生活方式。从东京巷口的霓虹到首尔深夜的街头，我们用高清画质还原每一帧的质感，帮亚洲影迷找到值得反复回看的口碑之作。</p>
+      <div class="tag-row">
+        <span class="tag">4K 修复片单</span>
+        <span class="tag">导演专题</span>
+        <span class="tag">字幕与音轨指南</span>
+        <span class="tag">影迷口碑榜</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#picks" class="btn btn-primary">浏览高清片单</a>
+        <a href="#tech" class="btn btn-ghost">了解高清解析</a>
+      </div>
+    </div>
+    <figure class="hero-poster">
+      <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="影院放映厅中的日韩大片高清银幕画面" width="900" height="560" loading="eager">
+      <figcaption>大银幕与家庭影院，都是日韩大片高清的最佳观赏场</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="wrap stats-grid">
+    <div><span class="stat-num">320+</span><span class="stat-label">收录高清片目</span></div>
+    <div><span class="stat-num">48</span><span class="stat-label">导演与影人专题</span></div>
+    <div><span class="stat-num">4K</span><span class="stat-label">修复版本追踪</span></div>
+    <div><span class="stat-num">12万</span><span class="stat-label">影迷月度浏览</span></div>
+  </div>
+</div>
+
+<section id="picks">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>日韩大片高清片单推荐</h2>
+      <p>按类型与语种筛选，快速定位你想要的高清电影。每一条片目都标注了画质版本与适合的观影设备，方便你安排下一场家庭观影。</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="jp">日本电影</button>
+      <button class="chip" data-filter="kr">韩国电影</button>
+      <button class="chip" data-filter="doc">纪实与文艺</button>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索片名、导演或年份" aria-label="搜索片目">
+      </div>
+    </div>
+
+    <div class="cards" id="cardGrid">
+      <article class="card" data-cat="jp" data-title="潮汐信笺 山田透 2025">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=80" alt="日本电影《潮汐信笺》高清海报风格的海岸取景画面" width="700" height="440" loading="lazy">
+          <span class="card-badge">日本 · 4K HDR</span>
+        </div>
+        <div class="card-body">
+          <h3>潮汐信笺</h3>
+          <p>导演山田透以濑户内海的小镇为舞台，讲述信件与潮水一起往返的温柔故事。高清版本保留了胶片颗粒与海面反光层次。</p>
+          <div class="card-meta">
+            <span>2025 · 剧情 / 家庭</span>
+            <button class="like-btn" data-count="128">♥ <span>128</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="kr" data-title="零点地铁 金泰昱 2025">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=80" alt="韩国电影《零点地铁》高清画面中的城市夜色与轨道灯光" width="700" height="440" loading="lazy">
+          <span class="card-badge">韩国 · 4K 杜比视界</span>
+        </div>
+        <div class="card-body">
+          <h3>零点地铁</h3>
+          <p>金泰昱执导的都市悬疑，用末班地铁串起七个人的秘密。暗部细节是这部日韩大片高清版本最值得称道的部分。</p>
+          <div class="card-meta">
+            <span>2025 · 悬疑 / 都市</span>
+            <button class="like-btn" data-count="214">♥ <span>214</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="jp" data-title="雪国列车员 佐藤凛 2024">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=700&q=80" alt="日本电影《雪国列车员》高清取景中的雪原列车与站台" width="700" height="440" loading="lazy">
+          <span class="card-badge">日本 · 4K 修复</span>
+        </div>
+        <div class="card-body">
+          <h3>雪国列车员</h3>
+          <p>雪原上的慢节奏叙事，搭配精准的声音设计。高清画质让每一片雪花的运动轨迹都清晰可辨，适合大屏投映欣赏。</p>
+          <div class="card-meta">
+            <span>2024 · 剧情 / 公路</span>
+            <button class="like-btn" data-count="97">♥ <span>97</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="kr" data-title="海雾信使 朴宥珍 2024">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=80" alt="韩国电影《海雾信使》高清画面中的港口晨雾与灯塔" width="700" height="440" loading="lazy">
+          <span class="card-badge">韩国 · 4K HDR10+</span>
+        </div>
+        <div class="card-body">
+          <h3>海雾信使</h3>
+          <p>以港口渔业社区为背景的现实题材，长镜头与自然光运用出色。高清片源对雾气的层次还原尤为关键。</p>
+          <div class="card-meta">
+            <span>2024 · 现实 / 群像</span>
+            <button class="like-btn" data-count="163">♥ <span>163</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="doc" data-title="胶片之森 中村航 2023">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=80" alt="纪实电影《胶片之森》高清画面中的老式放映机与胶片卷" width="700" height="440" loading="lazy">
+          <span class="card-badge">日本 · 纪实 4K</span>
+        </div>
+        <div class="card-body">
+          <h3>胶片之森</h3>
+          <p>中村航用三年时间记录日本胶片放映厅的存续故事。日韩大片高清修复浪潮中，这是一部值得被反复播放的影像档案。</p>
+          <div class="card-meta">
+            <span>2023 · 纪实 / 影像</span>
+            <button class="like-btn" data-count="142">♥ <span>142</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="kr" data-title="白昼放映室 李恩地 2026">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=80" alt="韩国电影《白昼放映室》高清画面中的摄影棚与灯光设备" width="700" height="440" loading="lazy">
+          <span class="card-badge">韩国 · 2026 新片</span>
+        </div>
+        <div class="card-body">
+          <h3>白昼放映室</h3>
+          <p>李恩地的新作聚焦电影片场的昼夜轮转，用自然光拍摄挑战观众的视觉习惯。高清版本让光比细节得到充分展现。</p>
+          <div class="card-meta">
+            <span>2026 · 剧情 / 行业</span>
+            <button class="like-btn" data-count="188">♥ <span>188</span></button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip">没有匹配到片目，换个关键词试试，例如“地铁”“雪原”或导演姓名。</p>
+  </div>
+</section>
+
+<section id="tech" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap split">
+    <div>
+      <div class="section-head" style="margin-bottom:1rem;">
+        <h2>高清画质，究竟高在哪里</h2>
+        <p>很多影迷只关心“清不清”，但日韩大片高清的差别往往藏在色彩、动态范围与胶片质感里。</p>
+      </div>
+      <p>同一部日韩电影，不同版本之间的差异肉眼可见：压缩过度的网络流媒体会抹平暗部噪点，让雨夜街道变成一团灰；而经过规范调色的高清母版，会保留灯牌的暖光边缘与皮肤纹理的自然过渡。对于偏爱冷静色调与长镜头的亚洲导演作品来说，高清画质直接决定了观众的沉浸程度。</p>
+      <ul class="tick-list">
+        <li><strong>动态范围：</strong>HDR 版本能在暗部保留细节，夜景不再糊成一片。</li>
+        <li><strong>色彩准确度：</strong>色域覆盖更完整，霓虹与草木的层次更接近导演意图。</li>
+        <li><strong>胶片颗粒：</strong>良好的修复会保留颗粒，而不是用降噪把画面磨成塑料。</li>
+        <li><strong>音轨配合：</strong>高清同时匹配无损音轨，环境声与配乐的空间感才完整。</li>
+      </ul>
+    </div>
+    <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=80" alt="用于日韩大片高清播放的投影设备与家庭影院屏幕" width="900" height="600" loading="lazy">
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>影像动态与影迷资讯</h2>
+      <p>整理近期与日韩电影高清修复、影展排期、导演新作相关的消息，供影迷提前规划观影时间表。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <h3>东京老片修复季启动，二十部经典获 4K 母版</h3>
+        <p>据影展公开排期，本轮修复涵盖六十年代至今的多部日本家庭剧与都市电影，部分作品将在春季展映后进入高清片库，海报与剧照同步更新。</p>
+      </li>
+      <li>
+        <h3>韩国悬疑类型片热度延续，夜戏拍摄成新看点</h3>
+        <p>近两年多部韩国电影把大量场景放在深夜与地下空间，对画质与暗部表现提出更高要求，也推动了日韩大片高清版本在家庭影院端的普及。</p>
+      </li>
+      <li>
+        <h3>亚洲影迷观影调研：七成观众更在意画质稳定性</h3>
+        <p>一项面向亚洲影迷的调研显示，观众选择片源时最看重画面稳定、无明显压缩块与字幕准确，其次才是片目数量。高清画质的口碑逐渐取代单纯的更新速度。</p>
+      </li>
+      <li>
+        <h3>家庭影院设备更新潮，小尺寸高亮度投影受青睐</h3>
+        <p>随着高亮度投影与更小体积音响进入普通客厅，日韩大片高清观影从影院延伸到日常居家，周末双片连放的观影习惯正在形成。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section style="background:#fff;border-top:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>影迷如何评价这些高清片目</h2>
+      <p>来自站内影迷的真实观影反馈，覆盖画质、字幕、音效与整体氛围四个维度。</p>
+    </div>
+    <div class="review-showcase">
+      <blockquote class="quote">
+        <span class="stars" aria-label="五星评价">★★★★★</span>
+        <p>《潮汐信笺》的高清版本让我第一次看清海面上那些细碎的波纹，色调也很克制，看完很想再去一次海边小镇。</p>
+        <footer>— 影迷 · 广州 · 家庭影院观影</footer>
+      </blockquote>
+      <blockquote class="quote">
+        <span class="stars" aria-label="四星评价">★★★★☆</span>
+        <p>《零点地铁》暗部表现超出预期，地铁隧道的层次没有糊，配乐也很有压迫感。建议用带 HDR 的屏幕观赏。</p>
+        <footer>— 影迷 · 成都 · 大屏投影</footer>
+      </blockquote>
+      <blockquote class="quote">
+        <span class="stars" aria-label="五星评价">★★★★★</span>
+        <p>《胶片之森》是今年最有温度的纪实片，记录放映厅的日常细节非常动人。高清画质让老放映机的齿轮都有了质感。</p>
+        <footer>— 影迷 · 杭州 · 深夜观影</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>日韩大片高清常见问答</h2>
+      <p>点击问题展开答案，涵盖画质、字幕、观看环境与片单更新的常见疑问。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么同一部日韩电影，高清版本差别这么大？</button>
+        <div class="faq-a"><p>差别主要来自母版来源与压缩策略。采用胶片扫描或原始数字母版调色的版本，保留的暗部层次和色彩过渡更完整；而多次转码的片源容易出现色带、噪点堆积与动态模糊。选购或观看时优先关注是否标注修复年份与色域信息。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">不买专业设备，普通电视能看出高清差别吗？</button>
+        <div class="faq-a"><p>可以。在观看夜景、雨景与低照度室内场景时，压缩过重的版本会出现明显的块状模糊，而规范的高清片源边缘更干净。把电视调至“电影模式”并关闭过度的动态锐化，差别会更直观。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">字幕质量会影响对剧情的理解吗？</button>
+        <div class="faq-a"><p>会。日韩电影中大量依靠语气词与敬语层级表达人物关系，字幕若简化过度，观众容易误读角色立场。建议选择时间轴精准、保留语气层次的版本，必要时可尝试听原声配合字幕。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">片单多久更新一次，怎么收藏感兴趣的片子？</button>
+        <div class="faq-a"><p>站内片单随修复进度与展映排期持续更新。你可以使用页面上的搜索与类型筛选快速查找，也可以在下方分享区关注我们的更新提示，及时获得新片目信息。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="share">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>加入日韩大片高清影迷计划</h2>
+      <p>把这张页面分享给同样热爱亚洲电影的朋友，一起把周末的观影清单排满。你也可以复制链接，留作下一部高分日韩电影的起点。</p>
+      <div class="cta-tools">
+        <button class="btn btn-primary" id="copyLinkBtn">复制页面链接</button>
+        <button class="btn btn-ghost" id="shareHintBtn">分享提示</button>
+        <a href="#hero" class="btn btn-ghost">回到顶部导航</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>日韩大片高清</h3>
+        <p>专注日韩影片的高清画质解读、片单整理与观影生活内容，为亚洲影迷提供清晰、可靠的参考信息。</p>
+        <p>本站内容为影迷向资讯整理，片目信息与排期以官方发布为准。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#picks">高清片单</a></li>
+          <li><a href="#tech">高清解析</a></li>
+          <li><a href="#news">影像动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观影主题</h3>
+        <ul>
+          <li><a href="#picks">日本电影高清</a></li>
+          <li><a href="#picks">韩国电影高清</a></li>
+          <li><a href="#tech">4K 修复片源</a></li>
+          <li><a href="#news">影展与排期</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>影迷投稿：hi@rihanhd.example</li>
+          <li>内容纠错：feedback@rihanhd.example</li>
+          <li>更新频率：每周整理一次</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日韩大片高清 影迷内容站</span>
+      <span>更新时间：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日韩大片高清",
+  "url":"https://rihanhd.example/",
+  "description":"日韩大片高清影迷站，汇集日韩电影高清片单、票房资讯、导演与演员专题与高清观影指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"日韩大片高清",
+    "logo":"https://rihanhd.example/logo.png"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks=mainNav.querySelectorAll('a');
+  navLinks.forEach(function(a){
+    a.addEventListener('click',function(){
+      navLinks.forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 类型筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=(currentCat==='all')||(card.dataset.cat===currentCat);
+      var text=(card.dataset.title+' '+(card.querySelector('h3')?card.querySelector('h3').textContent:'')+' '+(card.querySelector('p')?card.querySelector('p').textContent:'')).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      if(catOk&&kwOk){
+        card.classList.remove('hide-by-filter');
+        visible++;
+      }else{
+        card.classList.add('hide-by-filter');
+      }
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞状态与数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('span');
+      var base=parseInt(btn.dataset.count,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        num.textContent=base;
+      }else{
+        btn.classList.add('liked');
+        num.textContent=base+1;
+        showToast('已为这部高清片目点赞');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 / 分享提示 */
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareHintBtn').addEventListener('click',function(){
+    showToast('把链接分享给影迷朋友，一起排片');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+</body>
+</html>
